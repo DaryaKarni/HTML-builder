@@ -1,6 +1,3 @@
-// Running node 03-files-in-folder lists files from 03-files-in-folder/secret-folder to the console +15
-// Each line is formatted as <file name> - <extension> - <size> +20
-// Subdirectories are not listed; only files directly inside secret-folder appear +15
 const path = require('path');
 const fs = require('fs/promises');
 async function getFilesInfo(){
@@ -16,10 +13,3 @@ async function getFilesInfo(){
   }
 }
 getFilesInfo();
-//1. secretDir = path.join(__dirname, )
-//for each file 
-//is file
-//
-// process.stdout.write()
-//
-//

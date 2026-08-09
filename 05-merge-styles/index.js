@@ -14,6 +14,6 @@ async function mergeStyles(){
       styles.push(content);
     }
   }
-  fs.writeFile(outputPath, styles.join('\n'));
+  await fs.writeFile(outputPath, styles.join('\n'));
 }
 mergeStyles();
